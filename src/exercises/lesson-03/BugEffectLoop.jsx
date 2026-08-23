@@ -15,10 +15,11 @@ export default function BugEffectLoop() {
 
   useEffect(() => {
     setCount(count + 1);
-  });
+  }, []); // Add an empty dependency array to run the effect only once
 
   return <p>Bug 1 Count: {count}</p>;
 }
 
 // Explanation:
-// (Write your explanation here)
+// The effect was running every time the component rendered.
+// The empty array makes it run only once when the component loads.

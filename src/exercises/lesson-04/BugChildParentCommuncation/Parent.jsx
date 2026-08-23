@@ -12,7 +12,10 @@ export default function Parent() {
     <div>
       <h2>Parent-Child Communication</h2>
       <p>Counter: {count}</p>
-      <Child />
+      <Child onIncrement={increment} />
     </div>
   );
 }
+// Explanation:
+// The state stays in the parent.
+// The parent passes the increment function to the child.
